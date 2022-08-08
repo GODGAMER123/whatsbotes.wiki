@@ -146,3 +146,28 @@
 </tr>
 </tbody>
 </table>
+Example Execution 👇
+!allow
+!nopm
+!start
+!mute
+!ping
+!qr Whatsbot is made by Tuhin
+!carbon Whatsbot is made by Tuhin
+!yt https://youtu.be/PMFXWV2TD-0
+!help
+!tr Whatsbot is made by Tuhin
+!block
+!unmute
+!term ls
+!weather Kolkata
+!trbengali Whatsbot is made by Tuhin
+!trhindi Whatsbot is made by Tuhin
+!jiosaavn https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY
+!delete
+!ud Tuhin
+!git https://github.com/TheWhatsBot/WhatsBot
+!cricket https://www.cricbuzz.com/xyz 2m 15m
+!watch loki
+!emailverifier [me@thetuhin.com](mailto:me@thetuhin.com)
+!song makhna
