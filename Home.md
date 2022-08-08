@@ -147,27 +147,30 @@
 </tbody>
 </table>
 Example Execution 👇
-!allow
-!nopm
-!start
-!mute
-!ping
-!qr Whatsbot is made by Tuhin
-!carbon Whatsbot is made by Tuhin
-!yt https://youtu.be/PMFXWV2TD-0
-!help
-!tr Whatsbot is made by Tuhin
-!block
-!unmute
-!term ls
-!weather Kolkata
-!trbengali Whatsbot is made by Tuhin
-!trhindi Whatsbot is made by Tuhin
-!jiosaavn https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY
-!delete
-!ud Tuhin
-!git https://github.com/TheWhatsBot/WhatsBot
-!cricket https://www.cricbuzz.com/xyz 2m 15m
-!watch loki
-!emailverifier [me@thetuhin.com](mailto:me@thetuhin.com)
-!song makhna
+<br>
+<ul>
+<li><code>!allow</code></li>
+<li><code>!nopm</code></li>
+<li><code>!start</code></li>
+<li><code>!mute</code></li>
+<li><code>!ping</code></li>
+<li><code>!qr Whatsbot is made by Tuhin</code></li>
+<li><code>!carbon Whatsbot is made by Tuhin</code></li>
+<li><code>!yt <a href="https://youtu.be/PMFXWV2TD-0" rel="nofollow">https://youtu.be/PMFXWV2TD-0</a></code></li>
+<li><code>!help</code></li>
+<li><code>!tr Whatsbot is made by Tuhin</code></li>
+<li><code>!block</code></li>
+<li><code>!unmute</code></li>
+<li><code>!term ls</code></li>
+<li><code>!weather Kolkata</code></li>
+<li><code>!trbengali Whatsbot is made by Tuhin</code></li>
+<li><code>!trhindi Whatsbot is made by Tuhin</code></li>
+<li><code>!jiosaavn <a href="https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY" rel="nofollow">https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY</a></code></li>
+<li><code>!delete</code></li>
+<li><code>!ud Tuhin</code></li>
+<li><code>!git <a href="https://github.com/TheWhatsBot/WhatsBot">https://github.com/TheWhatsBot/WhatsBot</a></code></li>
+<li><code>!cricket <a href="https://www.cricbuzz.com/xyz" rel="nofollow">https://www.cricbuzz.com/xyz</a> 2m 15m</code></li>
+<li><code>!watch loki</code></li>
+<li><code>!emailverifier <a href="mailto:me@thetuhin.com">me@thetuhin.com</a></code></li>
+<li><code>!song makhna</code></li>
+</ul>
