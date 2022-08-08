@@ -14,13 +14,13 @@
 <ul>
 <li>Open it in any terminal (NodeJS and Npm) and run the following codes</li>
 </ul>
-<div class="snippet-clipboard-content notranslate position-relative overflow-auto"><pre class="notranslate"><code>git clone https://github.com/TheWhatsBot/WhatsBot.git
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto"><pre class="notranslate"><code>git clone https://github.com/GODGAMER123/Whatsbotes
 
 cd WhatsBot
 npm install
 npm run gentoken
 </code></pre><div class="zeroclipboard-container position-absolute right-0 top-0">
-    <clipboard-copy aria-label="Copy" class="ClipboardButton btn js-clipboard-copy m-2 p-0 tooltipped-no-delay" data-copy-feedback="Copied!" data-tooltip-direction="w" value="git clone https://github.com/TheWhatsBot/WhatsBot.git
+    <clipboard-copy aria-label="Copy" class="ClipboardButton btn js-clipboard-copy m-2 p-0 tooltipped-no-delay" data-copy-feedback="Copied!" data-tooltip-direction="w" value="git clone https://github.com/GODGAMER123/Whatsbotes
 
 cd WhatsBot
 npm install
@@ -113,7 +113,7 @@ https://thetuhin.com/session.secure" tabindex="0" role="button">
 <a id="user-content-4-now-everything-is-ready-you-can-deploy-it-follow-these-steps-" class="anchor" href="#4-now-everything-is-ready-you-can-deploy-it-follow-these-steps-" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a><strong>4. <em>Now Everything is ready you can Deploy it, Follow these steps</em></strong> 👇</h4>
 <ul>
 <li>Click this button 👇<br>
-<a href="https://heroku.com/deploy?template=https://github.com/TheWhatsBot/WhatsBot" title="Deploy with Heroku" rel="nofollow"><img src="https://camo.githubusercontent.com/6979881d5a96b7b18a057083bb8aeb87ba35fc279452e29034c1e1c49ade0636/68747470733a2f2f7777772e6865726f6b7563646e2e636f6d2f6465706c6f792f627574746f6e2e737667" alt="Deploy with Heroku" title="Deploy with Heroku" data-canonical-src="https://www.herokucdn.com/deploy/button.svg"></a>
+<a href="https://heroku.com/deploy?template=https://github.com/GODGAMER123/Whatsbotes" title="Deploy with Heroku" rel="nofollow"><img src="https://camo.githubusercontent.com/6979881d5a96b7b18a057083bb8aeb87ba35fc279452e29034c1e1c49ade0636/68747470733a2f2f7777772e6865726f6b7563646e2e636f6d2f6465706c6f792f627574746f6e2e737667" alt="Deploy with Heroku" title="Deploy with Heroku" data-canonical-src="https://www.herokucdn.com/deploy/button.svg"></a>
 </li>
 <li>Give an APP Name</li>
 <li>Select the server according to your MongoDB server's Location, It will Speed Up Database intensive works</li>
@@ -148,6 +148,5 @@ https://thetuhin.com/session.secure" tabindex="0" role="button">
 </ul>
 <p><br><br></p>
 <h3>
-<a id="user-content-you-will-not-get-any-error-if-you-follow-these-steps-correctly-however-if-you-encountered-any-error-you-can-message-at-whatsbot-support-on-telegram" class="anchor" href="#you-will-not-get-any-error-if-you-follow-these-steps-correctly-however-if-you-encountered-any-error-you-can-message-at-whatsbot-support-on-telegram" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>You will not get any error if you follow these steps correctly. However, if you encountered any error, you can message at <a href="http://telegram.dog/whatsbotsupport" rel="nofollow">Whatsbotes Support</a> on Telegram.</h3>
+<a id="user-content-you-will-not-get-any-error-if-you-follow-these-steps-correctly-however-if-you-encountered-any-error-you-can-message-at-whatsbot-support-on-telegram" class="anchor" href="#you-will-not-get-any-error-if-you-follow-these-steps-correctly-however-if-you-encountered-any-error-you-can-message-at-whatsbot-support-on-telegram" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>You will not get any error if you follow these steps correctly. However, if you encountered any error, you can message at <a href="" rel="nofollow">Whatsbotes Support</a> on Telegram.</h3>
 
-              </div>
